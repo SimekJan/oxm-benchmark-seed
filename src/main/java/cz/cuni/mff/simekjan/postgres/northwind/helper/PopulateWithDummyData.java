@@ -1,6 +1,5 @@
 package cz.cuni.mff.simekjan.postgres.northwind.helper;
 
-import cz.cuni.mff.simekjan.postgres.HibernateSessionManager;
 import cz.cuni.mff.simekjan.postgres.northwind.*;
 import org.hibernate.Session;
 import org.hibernate.Transaction;

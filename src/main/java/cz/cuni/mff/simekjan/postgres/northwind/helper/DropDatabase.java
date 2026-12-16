@@ -1,6 +1,5 @@
 package cz.cuni.mff.simekjan.postgres.northwind.helper;
 
-import cz.cuni.mff.simekjan.postgres.HibernateSessionManager;
 import org.hibernate.Session;
 
 public class DropDatabase {

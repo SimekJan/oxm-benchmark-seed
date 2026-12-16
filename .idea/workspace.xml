@@ -6,6 +6,25 @@
   <component name="ChangeListManager">
     <list default="true" id="47d0e2ad-cc71-4e89-9b44-3f765de542d3" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/mongo/MongoDbManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/mongo/MongoImporter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/mongo/queries/DocumentQuery.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/mongo/queries/DocumentQuery.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/mongo_embedded/EmbeddedMongoDbManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/mongo_embedded/EmbeddedMongoImporter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/mongo_embedded/queries/EmbeddedDocumentQuery.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/mongo_embedded/queries/EmbeddedDocumentQuery.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/neo4j/Neo4jImporter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/neo4j/Neo4jSessionManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/neo4j/queries/GraphQuery.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/neo4j/queries/GraphQuery.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/northwindDatasetSchema.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/northwindQueriesBasicNative.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/CriteriaExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/HibernateSessionManager.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/PostgresImporter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/northwind/helper/DropDatabase.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/northwind/helper/DropDatabase.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/northwind/helper/GenerateData.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/northwind/helper/GenerateData.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/northwind/helper/PopulateWithDummyData.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/northwind/helper/PopulateWithDummyData.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/queries/RelationalQuery.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/queries/RelationalQuery.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/cz/cuni/mff/simekjan/postgres/queries_legacy/basic_queries/Query1.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,23 +41,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.0" />
-      <entry key="M10" value="1.0" />
-      <entry key="M15" value="1.0" />
-      <entry key="M30" value="1.0" />
-      <entry key="H1" value="1.0" />
-      <entry key="H2" value="1.0" />
-      <entry key="H4" value="1.0" />
-      <entry key="D1" value="1.0" />
-      <entry key="W1" value="1.0" />
+      <entry key="MS100" value="1.9138314502294005" />
+      <entry key="MS500" value="1.9821395952633916" />
+      <entry key="S2" value="1.995504677670617" />
+      <entry key="S5" value="1.9981994402866303" />
+      <entry key="S10" value="1.9990993145261537" />
+      <entry key="S30" value="1.999699681326441" />
+      <entry key="S60" value="1.999849829387614" />
+      <entry key="M2" value="1.9999249118746938" />
+      <entry key="M5" value="1.999969964073263" />
+      <entry key="M10" value="1.9999849819238604" />
+      <entry key="M15" value="1.9999899879241796" />
+      <entry key="M30" value="1.9999949939495596" />
+      <entry key="H1" value="1.9999974969716472" />
+      <entry key="H2" value="1.9999987484850403" />
+      <entry key="H4" value="1.9999993742423245" />
+      <entry key="D1" value="1.9999998957070269" />
+      <entry key="W1" value="1.9999999851010033" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -60,23 +79,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8950250709279725" />
-      <entry key="MS500" value="0.9780634734473393" />
-      <entry key="S2" value="0.9944701686732144" />
-      <entry key="S5" value="0.9977843871238888" />
-      <entry key="S10" value="0.9988915792636801" />
-      <entry key="S30" value="0.9996303898263773" />
-      <entry key="S60" value="0.999815177833572" />
-      <entry key="M2" value="0.9999075846464872" />
-      <entry key="M5" value="0.9999630328336727" />
-      <entry key="M10" value="0.9999815162460117" />
-      <entry key="M15" value="0.9999876774593799" />
-      <entry key="M30" value="0.9999938387107091" />
-      <entry key="H1" value="0.9999969193506094" />
-      <entry key="H2" value="0.9999984596741184" />
-      <entry key="H4" value="0.9999992298367626" />
-      <entry key="D1" value="0.9999998716394193" />
-      <entry key="W1" value="0.9999999816627732" />
+      <entry key="MS100" value="1.7317335087871815" />
+      <entry key="MS500" value="1.942734459216868" />
+      <entry key="S2" value="1.9855043823886893" />
+      <entry key="S5" value="1.9941872570404344" />
+      <entry key="S10" value="1.9970912066544437" />
+      <entry key="S30" value="1.999029863480096" />
+      <entry key="S60" value="1.999514864363658" />
+      <entry key="M2" value="1.9997574153351703" />
+      <entry key="M5" value="1.9999029620905424" />
+      <entry key="M10" value="1.9999514803713228" />
+      <entry key="M15" value="1.9999676534311135" />
+      <entry key="M30" value="1.9999838266406722" />
+      <entry key="H1" value="1.9999919133016146" />
+      <entry key="H2" value="1.9999959566461272" />
+      <entry key="H4" value="1.9999979783218933" />
+      <entry key="D1" value="1.9999996630534862" />
+      <entry key="W1" value="1.9999999518647797" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -105,31 +124,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/simekja/Repos/oxm-benchmark-seed",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Problems",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "com.github.copilot.settings.chat.ChatConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/simekja/Repos/oxm-benchmark-seed&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Problems&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.github.copilot.settings.chat.ChatConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/docs" />
@@ -142,7 +161,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>

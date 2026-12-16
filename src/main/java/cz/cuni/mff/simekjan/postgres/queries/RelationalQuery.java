@@ -1,6 +1,5 @@
 package cz.cuni.mff.simekjan.postgres.queries;
 
-import cz.cuni.mff.simekjan.postgres.HibernateSessionManager;
 import cz.cuni.mff.simekjan.runner.Query;
 import org.hibernate.Session;
 
